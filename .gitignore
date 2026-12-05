@@ -17,15 +17,30 @@ compile_commands.json
 Builds/
 JuceLibraryCode/
 
+# ===== Visual Studio / CMake build output =====
+out/
+x64/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.ipch
+*.VC.db
+*.sdf
+
 # ===== Python =====
 .venv/
 venv/
+env/
+*_env/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 .ipynb_checkpoints/
 dist/
+# Ultralytics YOLO output (can contain videos)
+runs/
 
 # ===== Data & large files =====
 data/
