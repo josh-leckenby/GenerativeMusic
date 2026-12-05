@@ -1,0 +1,12 @@
+{
+    "input_path": "C:\\Users\\FinnZ\\OneDrive\\Documents\\Uni\\Year3\\Third Year Project\\ComputerVisionPyPrototype\\SampleVideos\\birds2.mp4",
+    "input_size": 2758377,
+    "input_modified": 1795017789628703200,
+    "model": "yolo11n.pt",
+    "confidence": 0.1,
+    "tracker": "bytetrack.yaml",
+    "classes": [
+        14
+    ],
+    "image_size": 960
+}
