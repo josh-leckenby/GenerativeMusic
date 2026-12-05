@@ -1,0 +1,59 @@
+# ===== C++ / CMake / JUCE =====
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.app
+# Projucer-generated (your prototypes may have these)
+Builds/
+JuceLibraryCode/
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+dist/
+
+# ===== Data & large files =====
+data/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.aif
+*.aiff
+# model weights (download on setup instead, e.g. yolo11n.pt)
+*.pt
+*.pth
+*.onnx
+
+# ===== Editors / IDEs =====
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+*.swp
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Secrets / local config =====
+.env
+*.local.json
